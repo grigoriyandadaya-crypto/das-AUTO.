@@ -1,0 +1,102 @@
+{
+  "Vehicles": [
+    {
+      "Id": 2,
+      "Brand": "Toyota",
+      "Model": "Camry",
+      "LicensePlate": "\u0415456\u041A\u042577",
+      "Year": 2022,
+      "Mileage": 31800,
+      "Status": 0,
+      "DriverId": null
+    },
+    {
+      "Id": 3,
+      "Brand": "\u0413\u0410\u0417",
+      "Model": "\u0413\u0430\u0437\u0435\u043B\u044C Next",
+      "LicensePlate": "\u041C789\u041E\u042077",
+      "Year": 2020,
+      "Mileage": 89500,
+      "Status": 0,
+      "DriverId": null
+    },
+    {
+      "Id": 4,
+      "Brand": "\u0422\u043E\u0435\u0442\u0438\u043A",
+      "Model": "\u0447\u0438\u043F\u0441\u0438\u043A",
+      "LicensePlate": "\u04451337\u0430\u043C",
+      "Year": 2004,
+      "Mileage": 1000,
+      "Status": 0,
+      "DriverId": null
+    },
+    {
+      "Id": 5,
+      "Brand": "mazda",
+      "Model": "6",
+      "LicensePlate": "\u0445733\u0435\u0430",
+      "Year": 2008,
+      "Mileage": 300000,
+      "Status": 0,
+      "DriverId": null
+    }
+  ],
+  "Drivers": [
+    {
+      "Id": 1,
+      "FullName": "\u0418\u0432\u0430\u043D\u043E\u0432 \u0418\u0432\u0430\u043D \u0418\u0432\u0430\u043D\u043E\u0432\u0438\u0447",
+      "LicenseCategory": "B, C",
+      "ExperienceYears": 8
+    },
+    {
+      "Id": 2,
+      "FullName": "\u041F\u0435\u0442\u0440\u043E\u0432 \u0410\u043B\u0435\u043A\u0441\u0435\u0439 \u0421\u0435\u0440\u0433\u0435\u0435\u0432\u0438\u0447",
+      "LicenseCategory": "B",
+      "ExperienceYears": 4
+    },
+    {
+      "Id": 3,
+      "FullName": "\u0411\u0443\u0431\u0430",
+      "LicenseCategory": "B",
+      "ExperienceYears": 50
+    },
+    {
+      "Id": 4,
+      "FullName": "LEE",
+      "LicenseCategory": "E",
+      "ExperienceYears": 50
+    },
+    {
+      "Id": 5,
+      "FullName": "MENT",
+      "LicenseCategory": "G",
+      "ExperienceYears": 2
+    },
+    {
+      "Id": 6,
+      "FullName": "\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439",
+      "LicenseCategory": "B",
+      "ExperienceYears": 3
+    }
+  ],
+  "FuelRecords": [
+    {
+      "Id": 1,
+      "VehicleId": 1,
+      "Date": "2026-12-10T08:41:00.5278718+03:00",
+      "Liters": 10,
+      "Cost": 760,
+      "MileageAtRefuel": 54400
+    }
+  ],
+  "MaintenanceRecords": [
+    {
+      "Id": 1,
+      "VehicleId": 1,
+      "Date": "2026-12-10T08:41:40.3222346+03:00",
+      "Description": "\u0437\u0430\u043C\u0435\u043D\u0430 \u043C\u0430\u0441\u043B\u0430",
+      "Cost": 10000,
+      "MileageAtService": 54400
+    }
+  ]
+}

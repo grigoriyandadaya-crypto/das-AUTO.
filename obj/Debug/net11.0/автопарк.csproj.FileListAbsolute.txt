@@ -1,0 +1,16 @@
+C:\Users\pupupu\Desktop\автопарк\bin\Debug\net11.0\автопарк.exe
+C:\Users\pupupu\Desktop\автопарк\bin\Debug\net11.0\автопарк.deps.json
+C:\Users\pupupu\Desktop\автопарк\bin\Debug\net11.0\автопарк.runtimeconfig.json
+C:\Users\pupupu\Desktop\автопарк\bin\Debug\net11.0\автопарк.runtimeconfig.dev.json
+C:\Users\pupupu\Desktop\автопарк\bin\Debug\net11.0\автопарк.dll
+C:\Users\pupupu\Desktop\автопарк\bin\Debug\net11.0\автопарк.pdb
+C:\Users\pupupu\Desktop\автопарк\obj\Debug\net11.0\автопарк.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pupupu\Desktop\автопарк\obj\Debug\net11.0\автопарк.AssemblyInfoInputs.cache
+C:\Users\pupupu\Desktop\автопарк\obj\Debug\net11.0\автопарк.AssemblyInfo.cs
+C:\Users\pupupu\Desktop\автопарк\obj\Debug\net11.0\автопарк.csproj.CoreCompileInputs.cache
+C:\Users\pupupu\Desktop\автопарк\obj\Debug\net11.0\автопарк.dll
+C:\Users\pupupu\Desktop\автопарк\obj\Debug\net11.0\refint\автопарк.dll
+C:\Users\pupupu\Desktop\автопарк\obj\Debug\net11.0\автопарк.pdb
+C:\Users\pupupu\Desktop\автопарк\obj\Debug\net11.0\автопарк.genruntimeconfig.cache
+C:\Users\pupupu\Desktop\автопарк\obj\Debug\net11.0\ref\автопарк.dll
+C:\Users\pupupu\Desktop\автопарк\obj\Debug\net11.0\автопарк.csproj.Up2Date
